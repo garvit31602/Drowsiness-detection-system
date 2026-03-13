@@ -1,0 +1,8 @@
+requests
+numpy
+pandas
+opencv-python
+matplotlib
+scikit-learn
+tensorflow
+pygame
